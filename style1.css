@@ -1,0 +1,314 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fffcfe;
+    color: #8b0558;
+}
+.navigationbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 7%;
+    background-color: #f9c1e0;
+   flex-wrap:wrap;
+   color:#8b0558;
+}
+.navigationbar a{
+    text-decoration: none;
+    color: #8b0558;
+    transition: color 0.3s ease;
+    font-size: 20px;
+}
+.navigationbar a:hover{
+    color: #ff69b4;
+}
+
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 65px 7%;
+    gap: 40px;
+    background-color: #f9e9e9;
+}
+
+.hero-text {
+    width: 50%;
+}
+
+.hero-text h1 {
+    font-family: Georgia, serif;
+    font-size: 48px;
+    color: #914e5e;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #6e5b5b;
+    margin-bottom: 25px;
+}
+
+#sellers{
+    text-align:center;
+    color:#8b0558;
+margin-top:50px;
+}
+
+
+
+
+.flowers {
+    padding: 70px 7%;
+    text-align: center;
+
+}
+
+.flowers h1,
+.about h1,
+.custom h1,
+.contact h1 {
+    font-family: Georgia, serif;
+    font-size: 34px;
+    color: #914e5e;
+    margin-bottom: 15px;
+}
+
+.flowers > p {
+    color: #806c6c;
+    margin-bottom: 40px;
+}
+
+.flower-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.flower-card {
+    width: 260px;
+    padding: 15px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(120, 70, 70, 0.10);
+    text-align: left;
+}
+
+.flower-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.flower-card h3 {
+    color: #914e5e;
+    margin-top: 15px;
+    font-family: Georgia, serif;
+}
+
+.flower-card p {
+    font-size: 14px;
+    color: #806c6c;
+    margin: 12px 0;
+    line-height: 1.5;
+}
+
+.flower-card h4 {
+    color: #b65e72;
+    margin-bottom: 15px;
+}
+
+
+
+
+
+
+.about {
+    background-color: #f9e9e9;
+    text-align: center;
+    padding: 65px 12%;
+}
+
+.about p {
+    line-height: 1.9;
+    color: #6e5b5b;
+}
+
+/* Custom Bouquet */
+
+.custom {
+    text-align: center;
+    padding: 70px 10%;
+    background-color: white;
+}
+
+.custom p {
+    color: #806c6c;
+    line-height: 1.8;
+    margin: 20px 0;
+}
+
+/* Contact */
+
+.contact {
+    text-align: center;
+    padding: 60px 10%;
+    background-color: #f9e9e9;
+}
+
+.contact p {
+    margin: 12px;
+    color: #6e5b5b;
+}
+
+/* Footer */
+
+footer {
+    background-color: #914e5e;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+footer h3 {
+    font-family: Georgia, serif;
+    margin-bottom: 12px;
+}
+
+footer p {
+    margin: 8px;
+    font-size: 14px;
+}
+
+
+/* ===== RESPONSIVE DESIGN ===== */
+
+/* Tablets */
+@media screen and (max-width: 992px) {
+
+    .navigationbar {
+        padding: 20px 4%;
+        gap: 15px;
+    }
+
+    .navigationbar h2 {
+        font-size: 22px;
+    }
+
+    .navigationbar a {
+        font-size: 16px;
+    }
+
+    .hero {
+        padding: 45px 4%;
+        gap: 25px;
+    }
+
+    .hero-text h1 {
+        font-size: 36px;
+    }
+
+    .hero-image img {
+        width: 320px;
+        height: 300px;
+    }
+
+    .flower-container {
+        flex-wrap: wrap;
+    }
+
+    .flower-card {
+        width: 45%;
+    }
+}
+
+
+/* Mobile Phones */
+@media screen and (max-width: 600px) {
+
+    /* Navigation */
+    .navigationbar {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+        padding: 20px;
+    }
+
+    .navigationbar h2 {
+        font-size: 23px;
+    }
+
+    .navigationbar a {
+        font-size: 16px;
+    }
+
+    /* Hero Section */
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 35px 20px;
+    }
+
+    .hero-text {
+        width: 100%;
+    }
+
+    .hero-text h1 {
+        font-size: 30px;
+    }
+
+    .hero-text p {
+        font-size: 15px;
+    }
+
+    .hero-image {
+        width: 100%;
+    }
+
+    .hero-image img {
+        width: 100%;
+        height: 280px;
+        object-fit: cover;
+    }
+
+    /* Best Sellers */
+    #sellers {
+        margin-top: 30px;
+        font-size: 14px;
+    }
+
+    /* Flower Cards */
+    .flowers {
+        padding: 35px 15px;
+    }
+
+    .flower-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .flower-card {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .flower-card img {
+        height: 250px;
+    }
+
+    /* About and Contact */
+    #about,
+    #contact {
+        padding: 30px 15px;
+    }
+}
